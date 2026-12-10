@@ -1,0 +1,13 @@
+<mat-card appearance="raised">
+  <img [src]="product_item().pictureUrl" alt="image of {{ product_item().name }}" />
+  <mat-card-content class="mt-2">
+    <h6 class="text-sm font-semibold uppercase line-clamp-1">{{ product_item().name }}</h6>
+    <p class="font-light">{{ product_item().price | currency }}</p>
+  </mat-card-content>
+  <mat-card-actions>
+    <button mat-stroked-button class="w-full">
+        <mat-icon>add_shopping_card</mat-icon>
+        Add to cart
+    </button>
+  </mat-card-actions>
+</mat-card>
